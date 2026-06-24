@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Marketplace</string>
+    <!--General-->
+    <string name="back_button">Go back to previous screen</string>
+    <!--Login Screen Composable-->
+    <string name="login_title">LOGIN</string>
+    <string name="username_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="login_btn_text">Login</string>
+    <string name="or_divider_text">OR</string>
+    <string name="forgot_password_text">Forgot Password</string>
+    <string name="create_account_text">New? Create Account</string>
+    <!--SignUp Screen Composable-->
+    <string name="signup_title">SIGNUP</string>
+    <string name="signup_btn_text">SignUp</string>
+    <string name="already_account_btn_text">Have an account already? Click here to login</string>
+    <string name="contact_number_label">Contact Number (with country code)</string>
+    <string name="email_id_label">Email Address</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <!--Product Screen Composable-->
+    <string name="product_title">PRODUCTS</string>
+    <string name="cart_title">CART</string><!--Cart title here for now-->
+    <string name="search_button_text">Search Products</string>
+    <string name="filter_button_text">Filter Products</string>
+    <string name="contact_seller_button_text">Contact Seller</string>
+    <string name="add_cart_button_text">Add to cart</string>
+    <string name="remove_cart_button_text">Remove from cart</string>
+    <string name="options_button_text">Options</string>
+    <!--Add Product Screen Composable-->
+    <string name="add_product_title">ADD PRODUCT</string>
+    <string name="product_name_label">Product Name</string>
+    <string name="price_label">Price</string>
+    <string name="tags_label">Tags</string>
+    <string name="specifications_label">Specifications</string>
+    <string name="add_product_button_text">Add Product</string>
+    <!--User Profile Composable-->
+    <string name="user_profile_title">USER PROFILE</string>
+    <string name="sign_out_button_text">SIGN OUT</string>
+    <string name="delete_profile_button_text">DELETE PROFILE</string>
+    <!--Edit Profile Composable-->
+    <string name="edit_profile_title">EDIT PROFILE</string>
+    <!--Settings Screen Composable-->
+    <string name="settings_title">SETTINGS</string>
+    <string name="permissions_section_title">PERMISSIONS</string>
+    <string name="phone_switch_text">Phone</string>
+    <string name="email_switch_text">E-mail</string>
+    <string name="notifications_switch_text">Notifications</string>
+    <string name="theme_section_title">THEME</string>
+    <string name="other_settings_section_title">OTHER SETTINGS</string>
+    <!--AppNav Composable-->
+    <string name="app_nav_title">AppNav</string>
+    <string name="product_nav_text">Products</string>
+    <string name="cart_nav_text">Cart</string>
+    <string name="user_profile_nav_text">Profile</string>
+    <string name="settings_nav_text">Settings</string>
+</resources>

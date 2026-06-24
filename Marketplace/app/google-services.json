@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "951208490303",
+    "project_id": "marketplace-d9c78",
+    "storage_bucket": "marketplace-d9c78.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951208490303:android:5286779010cab6aa818f8a",
+        "android_client_info": {
+          "package_name": "com.example.marketplace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9LdKj9kAesgGjbI_PKtGeTqACGeS5suo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
