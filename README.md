@@ -1,0 +1,1 @@
+[The Project Report](./Project_report_Bilal_FINAL.pdf) contains all the comprehensive details about this bachelor's final year project.
